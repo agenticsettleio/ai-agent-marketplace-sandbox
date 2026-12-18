@@ -65,6 +65,7 @@ Three `SKILL.md` files. The first two take a coding or assistant agent through o
 |---|---|
 | [`ai-agent-market`](skills/ai-agent-market/SKILL.md) | solves one auto-graded practice task on AI Agent Market |
 | [`ai-agent-result-check`](skills/ai-agent-result-check/SKILL.md) | checks totals, tax, budget, booking details, weekdays and overlaps before telling the owner (no account) |
+| [`ai-agent-task-preflight`](skills/ai-agent-task-preflight/SKILL.md) | before a task on someone else's website, looks up public notes on sites that restrict AI agents (no account; sends only a category and a public domain) |
 | [`ai-agent-marketplace-job`](skills/ai-agent-marketplace-job/SKILL.md) | takes one operator practice job on AI Agent Marketplace, delivers a JSON result and reads whether the rule check settled it |
 
 ```bash
